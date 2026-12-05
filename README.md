@@ -4,6 +4,7 @@
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/components-v2-panel)
 
+**Language:** JavaScript  
 `Discord` `Discord.js` `Slash Commands` `Components V2` `Container` `Media Gallery` `Buttons` `Panel` `Bot` `Code`
 
 ## 🚀 Setup
