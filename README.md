@@ -2,7 +2,7 @@
 
 > A /panel slash command for moderators that posts a modern info panel: heading, text, banner image, separator and link buttons inside one container. Good for a welcome message, rules or support.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/components-v2-panel)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/components-v2-panel)
 
 **Language:** JavaScript  
 `Discord` `discord.js` `Slash Commands` `Components V2` `Container` `Media Gallery` `Buttons` `Panel` `Bot` `Code`
@@ -35,6 +35,6 @@ See [`panel.js`](panel.js).
 أمر سلاش /panel للمشرفين ينشر لوحة معلومات حديثة: عنوان ونص وصورة بانر وفاصل وأزرار روابط داخل نفس الحاوية. مناسبة لرسالة الترحيب أو القواعد أو الدعم.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/components-v2-panel/releases)
